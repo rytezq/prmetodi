@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="prmetodi/prmetodi.csproj" />
+  <Project Path="prmetodi2/prmetodi2.csproj" />
+  <Project Path="prmetodi3/prmetodi3.csproj" />
+</Solution>
